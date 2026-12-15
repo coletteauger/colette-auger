@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colette Auger</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: white;
+        color: black;
+        font-family: Helvetica, Arial, sans-serif;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 30px;
+        font-size: 14px;
+    }
+
+    header a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .name {
+        font-size: 16px;
+    }
+
+    nav {
+        display: flex;
+        gap: 25px;
+    }
+
+    .gallery {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 10px 30px 25px;
+        height: calc(100vh - 70px);
+        align-items: flex-start;
+    }
+
+    .gallery img {
+        height: 83%;
+        width: auto;
+        flex: 0 0 auto;
+        object-fit: contain;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="name" href="index.html">Colette Auger</a>
+
+    <nav>
+        <a href="index.html">Overview</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="gallery">
+    <img src="Images/Overview/01.jpg" alt="">
+    <img src="Images/Overview/02.jpg" alt="">
+    <img src="Images/Overview/03.jpg" alt="">
+    <img src="Images/Overview/04.jpg" alt="">
+    <img src="Images/Overview/05.jpg" alt="">
+    <img src="Images/Overview/06.jpg" alt="">
+    <img src="Images/Overview/07.jpg" alt="">
+    <img src="Images/Overview/08.jpg" alt="">
+    <img src="Images/Overview/09.jpg" alt="">
+    <img src="Images/Overview/10.jpg" alt="">
+    <img src="Images/Overview/11.jpg" alt="">
+    <img src="Images/Overview/12.jpg" alt="">
+</main>
+
+</body>
+</html>
